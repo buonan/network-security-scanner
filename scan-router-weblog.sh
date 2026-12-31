@@ -1,4 +1,7 @@
 #!/bin/bash
+set -x
 
-./view-router-weblog.sh | \
-  python3 -u ~/security/threat-feeds/scan-router-logs.py
+SIZE="${1:-100000}"
+
+./view-router-weblog.sh clean . $SIZE |   python3 -u ./scan-router-logs.py
+
