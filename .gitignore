@@ -1,1 +1,22 @@
+# Certificates and Private Keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.csr
+id_rsa*
+id_ed25519*
+id_ecdsa*
+
+# Environment and Secrets
 .env
+.env.*
+!.env.example
+*.secret
+*secrets*.json
+*secrets*.yaml
+*secrets*.yml
+credentials.json
